@@ -110,6 +110,13 @@ pip install flask flask-sqlalchemy celery redis
 wsl --install
 ```
 
+> Use this command `--break-system-packages` to fix this error in wsl for version higher than `python3.14`
+```
+error: externally-managed-environment
+
+× This environment is externally managed
+```
+
 Restart your PC after installation. Then open WSL terminal.
 
 **Step 2: Install Redis inside WSL**
